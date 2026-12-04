@@ -88,24 +88,30 @@ npm run dev:eventlist
 The frontend is available at `http://localhost:3003`. Start all workspace
 applications with `npm run dev`.
 
-## Deploy the frontend to Netlify
+## Deploy to Netlify + Supabase
 
-Connect the repository root (`eventlist-platform`) to Netlify. The included
-`netlify.toml` sets the frontend as the base directory, builds the Next.js
-application, and explicitly loads Netlify's Next.js adapter.
+The included `netlify.toml` deploys `frontend/` using `@netlify/plugin-nextjs`.
+All `/api/*` endpoints (`/api/events`, `/api/admin/session`, `/api/feedback`,
+and `/api/health`) run directly as Next.js Route Handlers on Netlify Functions and
+connect to Supabase PostgreSQL via `DATABASE_URL` (no separate Express host is
+required).
 
-The Express API is a separate service and is not deployed by this configuration.
-Deploy `backend/` to a Node.js host with PostgreSQL, then set these environment
-variables in the Netlify site settings:
+1. Push the repository to GitHub (`main`) and connect it in **Netlify** (or deploy
+   with the Netlify CLI). Netlify automatically uses `netlify.toml` (`base = "frontend"`).
+2. In **Netlify → Site configuration → Environment variables**, set:
+   - `DATABASE_URL`: your Supabase PostgreSQL connection string (Pooler or Direct).
+   - `ADMIN_PASSWORD`: admin password (at least 12 characters).
+   - `ADMIN_SESSION_SECRET`: random signing secret (at least 32 characters).
+   - `NEXT_PUBLIC_APP_URL`: your public Netlify URL, e.g. `https://your-site.netlify.app`.
+3. Push the schema to Supabase and optionally seed sample events from `frontend/`:
 
-- `EVENTLIST_BACKEND_URL`: public backend origin, for example
-  `https://api.example.com` (do not append `/api`; Next.js proxies `/api/*`).
-- `NEXT_PUBLIC_APP_URL`: the public Netlify site URL, including `https://`.
+```powershell
+npx --env-file=.env.local drizzle-kit push
+npm run db:seed
+```
 
-Configure `DATABASE_URL`, `ADMIN_PASSWORD`, and `ADMIN_SESSION_SECRET` on the
-backend host, apply the database schema with `npm run db:push` from `backend/`,
-and redeploy the Netlify site after setting its environment variables. The API
-health endpoint should then be available at `/api/health` on the Netlify site.
+4. Trigger a redeploy in Netlify after saving environment variables, then verify
+   `https://your-site.netlify.app/api/health` returns `{"ok":true}`.
 
 ## Admin event management
 
