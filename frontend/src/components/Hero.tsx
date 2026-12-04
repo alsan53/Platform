@@ -17,6 +17,7 @@ import { useCountdown } from "@/hooks/useCountdown";
 import { useAppRouter } from "@/lib/router";
 import { fadeUp, staggerContainer, viewportOnce, EASE } from "@/lib/motion";
 import { formatDateRange, formatNumber, formatShortChip } from "@/lib/utils";
+import { EventImage } from "@/components/EventImage";
 
 /* ---------- animated stat numbers ---------- */
 function CountUp({ value, suffix = "" }: { value: number; suffix?: string }) {
@@ -190,8 +191,7 @@ export function Hero({ events, featured }: HeroProps) {
                 className="relative overflow-hidden rounded-2xl border border-white/10 bg-slate-900/50 shadow-[0_24px_80px_rgba(2,6,23,0.9)] backdrop-blur-md"
               >
                 <div className="relative h-44 overflow-hidden sm:h-48">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <EventImage
                     src={featured.imageUrl}
                     alt={featured.imageAlt}
                     className="h-full w-full object-cover"

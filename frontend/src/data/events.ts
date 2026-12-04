@@ -25,8 +25,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Tangerang",
     country: "Indonesia",
     priceLabel: "Rp 1,850,000",
-    imageUrl:
-      "/images/events/tech-in-asia.jpg",
+    imageUrl: "",
     imageAlt: "Conference audience under dramatic stage lighting",
     websiteUrl: "https://www.techinasia.com/conference",
     organizer: "Tech in Asia",
@@ -89,8 +88,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Jakarta",
     country: "Indonesia",
     priceLabel: "Rp 2,400,000",
-    imageUrl:
-      "/images/events/djakarta-warehouse.jpg",
+    imageUrl: "",
     imageAlt: "Vibrant nightclub lighting with energetic motion blur",
     websiteUrl: "https://dwpfest.com",
     organizer: "Ismaya Live",
@@ -136,8 +134,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "San Jose",
     country: "United States",
     priceLabel: "$1,199",
-    imageUrl:
-      "/images/events/nvidia-gtc.jpg",
+    imageUrl: "",
     imageAlt: "Audience silhouettes watching a live event with vibrant stage lights",
     websiteUrl: "https://www.nvidia.com/gtc/",
     organizer: "NVIDIA",
@@ -183,8 +180,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Cologne",
     country: "Germany",
     priceLabel: "€29.50",
-    imageUrl:
-      "/images/events/gamescom.jpg",
+    imageUrl: "",
     imageAlt: "Gamers competing in a neon-lit cyber arena",
     websiteUrl: "https://www.gamescom.global",
     organizer: "Koelnmesse",
@@ -230,8 +226,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Boom",
     country: "Belgium",
     priceLabel: "€310",
-    imageUrl:
-      "/images/events/tomorrowland.jpg",
+    imageUrl: "",
     imageAlt: "Colorful nighttime concert with a lively crowd and stage lights",
     websiteUrl: "https://www.tomorrowland.com",
     organizer: "Tomorrowland BV",
@@ -277,8 +272,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Singapore",
     country: "Singapore",
     priceLabel: "SGD 599",
-    imageUrl:
-      "/images/events/echelon.jpg",
+    imageUrl: "",
     imageAlt: "A large audience listening to a speaker at a business conference",
     websiteUrl: "https://e27.co/echelon/",
     organizer: "e27",
@@ -324,8 +318,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "San Francisco",
     country: "United States",
     priceLabel: "$599",
-    imageUrl:
-      "/images/events/config.jpg",
+    imageUrl: "",
     imageAlt: "Colorful abstract figures casting dynamic shadows on a wall",
     websiteUrl: "https://config.figma.com",
     organizer: "Figma",
@@ -371,8 +364,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Chiba",
     country: "Japan",
     priceLabel: "¥3,000",
-    imageUrl:
-      "/images/events/tokyo-game-show.jpg",
+    imageUrl: "",
     imageAlt: "Focused gamers competing in a high-tech arena",
     websiteUrl: "https://tgs.cesa.or.jp/",
     organizer: "CESA",
@@ -418,8 +410,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Bali",
     country: "Indonesia",
     priceLabel: "Rp 650,000",
-    imageUrl:
-      "/images/events/soundrenaline.jpg",
+    imageUrl: "",
     imageAlt: "An energetic night concert with a vibrant crowd",
     websiteUrl: "https://soundrenaline.id",
     organizer: "Ravel Entertainment",
@@ -465,8 +456,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Mountain View",
     country: "United States",
     priceLabel: "Free · Online",
-    imageUrl:
-      "/images/events/google-io.jpg",
+    imageUrl: "",
     imageAlt: "A diverse audience engaged at an indoor tech event",
     websiteUrl: "https://io.google",
     organizer: "Google",
@@ -512,8 +502,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Jakarta",
     country: "Indonesia",
     priceLabel: "Rp 950,000",
-    imageUrl:
-      "/images/events/indonesia-business-forum.jpg",
+    imageUrl: "",
     imageAlt: "A large auditorium gathering with a speaker at the lectern",
     websiteUrl: "https://kadin.id",
     organizer: "KADIN Indonesia",
@@ -559,8 +548,7 @@ export const MOCK_EVENTS: readonly Event[] = [
     city: "Barcelona",
     country: "Spain",
     priceLabel: "€449",
-    imageUrl:
-      "/images/events/offf.jpg",
+    imageUrl: "",
     imageAlt: "Sculptural horse in an abstract art gallery with colorful backdrop",
     websiteUrl: "https://www.offf.barcelona",
     organizer: "OFFF Festival",

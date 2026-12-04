@@ -31,6 +31,7 @@ import {
   getInitials,
 } from "@/lib/utils";
 import { modalVariants, overlayVariants } from "@/lib/motion";
+import { EventImage } from "@/components/EventImage";
 
 const AVATAR_GRADIENTS = [
   "from-cyan-400 to-blue-600",
@@ -115,8 +116,7 @@ export function EventModal({
                   <div className="modal-scroll flex-1 overflow-y-auto overscroll-contain">
                     {/* Large header image */}
                     <div className="relative h-56 shrink-0 sm:h-72">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
+                      <EventImage
                         src={display.imageUrl}
                         alt={display.imageAlt}
                         className="h-full w-full object-cover"

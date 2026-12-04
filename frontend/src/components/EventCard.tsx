@@ -16,6 +16,7 @@ import {
   formatShortChip,
 } from "@/lib/utils";
 import { EASE } from "@/lib/motion";
+import { EventImage } from "@/components/EventImage";
 
 const itemVariants: Variants = {
   hidden: { opacity: 0, y: 26, scale: 0.97 },
@@ -90,8 +91,7 @@ export function EventCard({
       >
         {/* Image header */}
         <div className="relative h-44 overflow-hidden">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <EventImage
             src={event.imageUrl}
             alt={event.imageAlt}
             loading="lazy"
