@@ -91,8 +91,8 @@ applications with `npm run dev`.
 ## Deploy the frontend to Netlify
 
 Connect the repository root (`eventlist-platform`) to Netlify. The included
-`netlify.toml` sets the frontend as the base directory and builds the Next.js
-application; Netlify detects Next.js and applies its adapter automatically.
+`netlify.toml` sets the frontend as the base directory, builds the Next.js
+application, and explicitly loads Netlify's Next.js adapter.
 
 The Express API is a separate service and is not deployed by this configuration.
 Deploy `backend/` to a Node.js host with PostgreSQL, then set these environment
